@@ -1,0 +1,22 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('a0cf197b-fac6-5f3a-b029-ab9e9cee649e')/channels",
+  "@odata.count": 2,
+  "value": [
+    {
+      "createdDateTime": "2025-07-13T17:00:00.000Z",
+      "description": "Sales team announcements and pipeline hygiene.",
+      "displayName": "General",
+      "id": "e734b25d-3424-5b82-bc08-2d33be0d3606",
+      "membershipType": "standard",
+      "webUrl": "https://teams.asterlane.example/l/channel/e734b25d-3424-5b82-bc08-2d33be0d3606"
+    },
+    {
+      "createdDateTime": "2025-07-20T17:00:00.000Z",
+      "description": "Pursuit workspace for the Granite Peak Manufacturing account.",
+      "displayName": "Deal Room — Granite Peak",
+      "id": "5c14862e-301a-5c23-adc7-1527e866b51f",
+      "membershipType": "standard",
+      "webUrl": "https://teams.asterlane.example/l/channel/5c14862e-301a-5c23-adc7-1527e866b51f"
+    }
+  ]
+}

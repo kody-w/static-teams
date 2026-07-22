@@ -1,0 +1,22 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9')/channels",
+  "@odata.count": 2,
+  "value": [
+    {
+      "createdDateTime": "2025-08-12T17:00:00.000Z",
+      "description": "Field team announcements and logistics.",
+      "displayName": "General",
+      "id": "cf116158-3dad-5cfc-b37b-c9d6dda1673d",
+      "membershipType": "standard",
+      "webUrl": "https://teams.asterlane.example/l/channel/cf116158-3dad-5cfc-b37b-c9d6dda1673d"
+    },
+    {
+      "createdDateTime": "2025-08-19T17:00:00.000Z",
+      "description": "Same-day scheduling and work order assignment.",
+      "displayName": "Dispatch",
+      "id": "fc539ff7-8611-5647-afe8-45b769a27316",
+      "membershipType": "standard",
+      "webUrl": "https://teams.asterlane.example/l/channel/fc539ff7-8611-5647-afe8-45b769a27316"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9')/channels('fc539ff7-8611-5647-afe8-45b769a27316')/messages",
+  "@odata.count": 13,
+  "value": [
+    {
+      "attachments": [],
+      "body": {
+        "content": "The post-resolution vibration check for CAS-260132 — line three unplanned downtime from spindle vibration at Granite Peak Manufacturing — is due this week. The resolution notes call for a follow-up reading under full load. Requesting a slot.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T10:30:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jamie Ortiz",
+          "id": "dfebd12b-a994-5824-96db-86aace483401",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-17T10:30:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Granite Peak spindle-vibration follow-up (CAS-260132)"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "I am holding WO-260106 (Orchard Signal Works, control panel intermittently restarts) and WO-260113 (Juniper Ridge Furnishings, desk assembly guide) today. Thursday morning is my first opening.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T10:41:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Drew Morgan",
+          "id": "f64c7f03-b5b0-55b9-81af-8c24e8001648",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "00f45582-8ee3-5b37-80eb-4b37e3fef5f0",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T10:41:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "I can take it Wednesday after WO-260102 (Marigold Field Services, mobile workstation cart wheel) wraps — that site is twenty minutes from Granite Peak.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T10:52:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Riley Chen",
+          "id": "aa8c93ac-7561-5cba-a74b-5fcc40615c89",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "c30b328a-e0df-5b8c-ac71-bd1ada7f6d1e",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T10:52:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Wednesday it is. Riley, bring the vibration meter and capture readings on line three under full production load.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T11:03:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jamie Ortiz",
+          "id": "dfebd12b-a994-5824-96db-86aace483401",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "4205c0cf-0305-5e12-a281-069de047f853",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T11:03:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Reminder: log the readings against the case so Customer Service can attach them to the CAS-260132 history.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T11:14:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Cameron Wells",
+          "id": "b9f908d9-d77d-5852-8504-0390c65005f6",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "aca09ee5-473e-530b-acf2-a269274a6778",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T11:14:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Confirmed. WO-260111 (Granite Finch Labs, sensor kit calibration report) is adjacent territory, so I will swing by there if the Granite Peak visit finishes early.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T11:25:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Riley Chen",
+          "id": "aa8c93ac-7561-5cba-a74b-5fcc40615c89",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "8c76157c-74aa-599c-85ee-e2e1ce1042bb",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T11:25:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Approved. Dispatch board updated for Wednesday.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T11:36:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jamie Ortiz",
+          "id": "dfebd12b-a994-5824-96db-86aace483401",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "fefb1a68-7a2b-596d-acda-66c2e6ce461c",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T11:36:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "80171515-4bbc-52d0-8100-fde6a106379f",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Escalations needs same-day service on the aisle-four refrigeration alarm at Harbor Lights Grocery, tracked as CAS-260138. The telemetry alert shows case temperature out of range and the compressor is reportedly short-cycling.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T11:47:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Cameron Wells",
+          "id": "b9f908d9-d77d-5852-8504-0390c65005f6",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "750de14a-ca79-5761-b786-e2a6e69936d4",
+      "importance": "urgent",
+      "lastModifiedDateTime": "2026-07-17T11:47:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Harbor Lights aisle-four refrigeration — same-day dispatch (CAS-260138)"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "I can be on site in about 90 minutes after clearing WO-260100 (Cedar Hollow Printing, replacement toner shipment).",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T11:58:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Drew Morgan",
+          "id": "f64c7f03-b5b0-55b9-81af-8c24e8001648",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "43e07507-3901-5b75-b05d-7f0f7fb35fdf",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-17T11:58:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "750de14a-ca79-5761-b786-e2a6e69936d4",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Assigned to Drew. Short-cycling suggests the start relay or contactor — bring the relay kit and a spare contactor.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T12:09:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Cameron Wells",
+          "id": "b9f908d9-d77d-5852-8504-0390c65005f6",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "63271e8b-6326-5bb2-9d5b-596c5cd7a978",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-17T12:09:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "750de14a-ca79-5761-b786-e2a6e69936d4",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "On site. Confirmed short-cycling at the compressor; replaced the start relay. The unit is pulling back down into range now.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T12:20:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Drew Morgan",
+          "id": "f64c7f03-b5b0-55b9-81af-8c24e8001648",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "28e0ba0c-aa6d-59f0-b3ad-3e08a22a8b39",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T12:20:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "750de14a-ca79-5761-b786-e2a6e69936d4",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Hold on site until it keeps temperature for two hours per the Escalations request, then report back on CAS-260138.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T12:31:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Cameron Wells",
+          "id": "b9f908d9-d77d-5852-8504-0390c65005f6",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "8e989f8c-31a9-504a-a6e7-74d2558984ca",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T12:31:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "750de14a-ca79-5761-b786-e2a6e69936d4",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Two-hour hold complete and temperature is stable. The telemetry alert has cleared. Notes sent to Customer Service for the case record.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "fc539ff7-8611-5647-afe8-45b769a27316",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T12:42:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Drew Morgan",
+          "id": "f64c7f03-b5b0-55b9-81af-8c24e8001648",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "9ab6c1e1-6aca-5a29-a86b-df677cbb8a41",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T12:42:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "750de14a-ca79-5761-b786-e2a6e69936d4",
+      "subject": null
+    }
+  ]
+}

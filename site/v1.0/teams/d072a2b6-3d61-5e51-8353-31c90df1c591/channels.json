@@ -1,0 +1,22 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('d072a2b6-3d61-5e51-8353-31c90df1c591')/channels",
+  "@odata.count": 2,
+  "value": [
+    {
+      "createdDateTime": "2025-06-13T17:00:00.000Z",
+      "description": "Announcements and day-to-day coordination for the service desk.",
+      "displayName": "General",
+      "id": "8c82dca0-71a3-574d-b9c4-49b4685475b2",
+      "membershipType": "standard",
+      "webUrl": "https://teams.asterlane.example/l/channel/8c82dca0-71a3-574d-b9c4-49b4685475b2"
+    },
+    {
+      "createdDateTime": "2025-06-20T17:00:00.000Z",
+      "description": "Active high-severity cases that need cross-team attention.",
+      "displayName": "Escalations",
+      "id": "c64ee5cb-8955-5e0b-a529-e08748704201",
+      "membershipType": "standard",
+      "webUrl": "https://teams.asterlane.example/l/channel/c64ee5cb-8955-5e0b-a529-e08748704201"
+    }
+  ]
+}

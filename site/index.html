@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static Teams — Aster Lane Office Systems</title>
+<style>
+  :root {
+    --bg: #0e1116; --panel: #161b23; --line: #262d38;
+    --text: #d7dde6; --dim: #8b95a3; --accent: #6ea8fe; --ok: #62c48b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: 0.5px; }
+  h1 svg { vertical-align: -4px; margin-right: 10px; }
+  h2 { font-size: 15px; color: var(--accent); margin: 36px 0 10px; text-transform: uppercase; letter-spacing: 1.5px; }
+  p { color: var(--dim); margin: 8px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .disclaimer {
+    border: 1px solid var(--line); background: var(--panel); border-radius: 8px;
+    padding: 12px 16px; margin: 20px 0; color: var(--dim); font-size: 13px;
+  }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--line); font-size: 14px; }
+  th { color: var(--dim); font-weight: normal; text-transform: uppercase; font-size: 11px; letter-spacing: 1px; }
+  tr:last-child td { border-bottom: none; }
+  td.count { color: var(--ok); text-align: right; }
+  pre {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 14px 16px; overflow-x: auto; font-size: 13px; color: var(--text);
+  }
+  code { color: var(--ok); }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="1" y="3" width="16" height="12" rx="3" stroke="#6ea8fe" stroke-width="2"/>
+      <path d="M5 20l3-5" stroke="#6ea8fe" stroke-width="2" stroke-linecap="round"/>
+      <rect x="12" y="11" width="13" height="10" rx="3" fill="#0e1116" stroke="#62c48b" stroke-width="2"/>
+      <path d="M22 24l-2.5-3.5" stroke="#62c48b" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    Static Teams
+  </h1>
+  <p>A deterministic, serverless team-chat API for the fictional operator tenant
+     <strong>Aster Lane Office Systems</strong>. Three teams, six channels, and threaded
+     channel messages served as plain JSON in Graph-style collaboration shapes —
+     built for demos, tests, and cross-system agent joins with the
+     <a href="https://kody-w.github.io/static-dynamics-365/">Static Dynamics 365</a> tenant.</p>
+
+  <div class="disclaimer">
+    Independently authored simulator serving Graph-style collaboration shapes.
+    Not affiliated with, endorsed by, or claiming parity with Microsoft.
+    All people, organizations, messages, and identifiers are synthetic;
+    domains use <code>.example</code>.
+  </div>
+
+  <h2>Collections</h2>
+  <table id="collections">
+    <thead><tr><th>Collection</th><th>Path</th><th style="text-align:right">Records</th></tr></thead>
+    <tbody><tr><td colspan="3">Loading registry.json…</td></tr></tbody>
+  </table>
+
+  <h2>Read example</h2>
+  <pre>const teams = await fetch("./v1.0/teams.json").then(r =&gt; r.json());
+const team = teams.value.find(t =&gt; t.displayName === "Customer Service");
+
+const channels = await fetch(`./v1.0/teams/${team.id}/channels.json`).then(r =&gt; r.json());
+const escalations = channels.value.find(c =&gt; c.displayName === "Escalations");
+
+const messages = await fetch(
+  `./v1.0/teams/${team.id}/channels/${escalations.id}/messages.json`
+).then(r =&gt; r.json());
+
+console.log(messages.value[0].subject);      // cites CAS-260138
+console.log(messages.value[0].from.user.displayName);</pre>
+
+  <h2>Write API</h2>
+  <p>Open a GitHub issue titled <code>[TEAMS] ...</code> with a fenced
+     <code>```json</code> command (schema <code>teams-write/1.0</code>).
+     v1 supports <code>create</code> message in a channel and <code>update</code>
+     of a message's <code>importance</code>. The workflow validates, rebuilds,
+     tests, commits, and redeploys — the write is readable JSON in about a minute.
+     See <a href="https://github.com/kody-w/static-teams/blob/main/API.md">API.md</a>.</p>
+
+  <footer>
+    <a href="https://github.com/kody-w/static-teams">GitHub repository</a> ·
+    <a href="https://kody-w.github.io/static-dynamics-365/">Static Dynamics 365</a> ·
+    <a href="https://kody-w.github.io/RAR/">RAR agent store</a>
+  </footer>
+</main>
+<script>
+(async () => {
+  const tbody = document.querySelector("#collections tbody");
+  try {
+    const registry = await fetch("./registry.json").then(r => r.json());
+    tbody.innerHTML = "";
+    for (const entry of registry.collections) {
+      const label = entry.channel
+        ? `${entry.team} / ${entry.channel} messages`
+        : entry.team
+          ? `${entry.team} channels`
+          : "teams";
+      const row = document.createElement("tr");
+      const name = document.createElement("td");
+      name.textContent = label;
+      const path = document.createElement("td");
+      const link = document.createElement("a");
+      link.href = "./" + entry.path;
+      link.textContent = entry.path;
+      path.appendChild(link);
+      const count = document.createElement("td");
+      count.className = "count";
+      count.textContent = String(entry.count);
+      row.append(name, path, count);
+      tbody.appendChild(row);
+    }
+  } catch (error) {
+    tbody.innerHTML = "<tr><td colspan='3'>Serve over HTTP to load counts (python3 -m http.server --directory site).</td></tr>";
+  }
+})();
+</script>
+</body>
+</html>

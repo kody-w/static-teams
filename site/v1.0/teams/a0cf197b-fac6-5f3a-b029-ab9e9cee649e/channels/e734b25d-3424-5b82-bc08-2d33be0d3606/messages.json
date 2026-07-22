@@ -1,0 +1,114 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('a0cf197b-fac6-5f3a-b029-ab9e9cee649e')/channels('e734b25d-3424-5b82-bc08-2d33be0d3606')/messages",
+  "@odata.count": 4,
+  "value": [
+    {
+      "attachments": [],
+      "body": {
+        "content": "Before Friday's review, please make sure every open opportunity has a current close date and a next step recorded. Stale next steps are the first thing the review flags.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "e734b25d-3424-5b82-bc08-2d33be0d3606",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T01:00:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "53b5aa7a-5613-5f9e-a628-ecdce427e6c5",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T01:00:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Pipeline hygiene before Friday"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Done on my side. Both of my open pursuits have next steps dated this week.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "e734b25d-3424-5b82-bc08-2d33be0d3606",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T01:11:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Alex Kim",
+          "id": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "6d7cf8cd-c53f-573d-843c-474cfbb13c08",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T01:11:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "53b5aa7a-5613-5f9e-a628-ecdce427e6c5",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Updating mine this afternoon after the discovery call.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "e734b25d-3424-5b82-bc08-2d33be0d3606",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T01:22:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Sam Patel",
+          "id": "b64f783d-7ef1-524b-8b9c-401a2de0bd08",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "a25ad6e8-14d8-526d-9795-4adc6db50765",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T01:22:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "53b5aa7a-5613-5f9e-a628-ecdce427e6c5",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "I opened a dedicated deal room channel for the Granite Peak Manufacturing pursuit. All strategy for that account moves there so this channel stays readable.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "e734b25d-3424-5b82-bc08-2d33be0d3606",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T01:33:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "b89bb259-811f-54a7-88a1-8270f1a7288c",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T01:33:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "New deal room"
+    }
+  ]
+}

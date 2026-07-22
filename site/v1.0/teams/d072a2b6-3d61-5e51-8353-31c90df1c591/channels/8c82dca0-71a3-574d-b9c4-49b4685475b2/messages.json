@@ -1,0 +1,141 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('d072a2b6-3d61-5e51-8353-31c90df1c591')/channels('8c82dca0-71a3-574d-b9c4-49b4685475b2')/messages",
+  "@odata.count": 5,
+  "value": [
+    {
+      "attachments": [],
+      "body": {
+        "content": "Coverage plan: Jordan owns the phone queue mornings, Casey owns web and email intake afternoons. I will float on escalations. Swap requests go in this thread.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "8c82dca0-71a3-574d-b9c4-49b4685475b2",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T17:00:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Morgan Ellis",
+          "id": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "f30c75fa-d1d3-5115-930f-37dcdbf9871a",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T17:00:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Queue coverage this week"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Works for me. I will also keep an eye on the escalations channel while I am on the phones.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "8c82dca0-71a3-574d-b9c4-49b4685475b2",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T17:11:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jordan Lee",
+          "id": "be4368f9-2d8f-5a72-aad0-7e400a346005",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "9fb710bd-09b7-52c8-be56-c7e2ff60c222",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T17:11:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "f30c75fa-d1d3-5115-930f-37dcdbf9871a",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Confirmed. Web intake volume has been light this week, so I can absorb overflow from the phone queue after 2 PM.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "8c82dca0-71a3-574d-b9c4-49b4685475b2",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T17:22:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Casey Rivera",
+          "id": "13705832-1253-5bcd-afd8-c7a759a16d4d",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "94fbd0e7-0b0b-513a-8a4a-b99ef9eb8ec8",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T17:22:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "f30c75fa-d1d3-5115-930f-37dcdbf9871a",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Reminder before the weekly review: every High priority case needs a logged first response inside the SLA window. If you cannot reach the customer, log the attempt on the case.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "8c82dca0-71a3-574d-b9c4-49b4685475b2",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T17:33:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Morgan Ellis",
+          "id": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "42e70753-0ac8-534a-a456-8c47478a6c75",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-16T17:33:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Reminder: first response on every High priority case"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Understood. All of my open High cases have first responses logged as of this morning.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "8c82dca0-71a3-574d-b9c4-49b4685475b2",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T17:44:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Casey Rivera",
+          "id": "13705832-1253-5bcd-afd8-c7a759a16d4d",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "32da0415-a24c-56aa-8f8c-01607f706a51",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T17:44:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "42e70753-0ac8-534a-a456-8c47478a6c75",
+      "subject": null
+    }
+  ]
+}

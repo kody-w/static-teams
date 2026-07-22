@@ -1,0 +1,330 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('a0cf197b-fac6-5f3a-b029-ab9e9cee649e')/channels('5c14862e-301a-5c23-adc7-1527e866b51f')/messages",
+  "@odata.count": 12,
+  "value": [
+    {
+      "attachments": [],
+      "body": {
+        "content": "Kicking off the deal room for Granite Peak Manufacturing. Post-mortem context first: we lost 'Granite Finch Labs — Office sensor deployment' at $8,325.00, and the loss notes point at late-stage discounting. We are not repeating that pattern here.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T02:30:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-17T02:30:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Granite Peak Manufacturing — pursuit kickoff"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Their service history is our strongest asset. CAS-260132, the line three unplanned downtime from spindle vibration, was resolved by our field team and the customer credited the fast turnaround. I want that resolution story in the first meeting.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T02:41:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Alex Kim",
+          "id": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "7332f96e-3fb4-50cb-af28-072385a70cba",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T02:41:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Comparable wins to anchor pricing: 'Maple Thread Textiles — Preventive maintenance program' closed won at $7,575.00 and 'Harbor Pine Consulting — Mobile workstation expansion' closed won at $7,200.00. Granite Peak floor operations also asked about mobile carts during the last field visit.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T02:52:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Sam Patel",
+          "id": "b64f783d-7ef1-524b-8b9c-401a2de0bd08",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "6ab7af7d-e470-5975-9b3e-e648429215f7",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T02:52:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Target a proposal in the $8,000 to $9,500 range. Note that 'Prairie Wind Energy Cooperative — Mobile workstation expansion' at $9,450.00 stalled in Propose and was lost — keep the initial scope tighter than that one.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T03:03:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "06e88eae-e0bd-5690-8204-1c6743c336ad",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T03:03:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Agreed. I will create the opportunity record in CRM after the discovery call so the estimate reflects what operations actually asks for, not our guess.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T03:14:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Alex Kim",
+          "id": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "0f121d54-e16b-594b-83ea-807a5a435e28",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T03:14:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Discovery call is booked with their operations lead for Thursday morning.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T03:25:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Sam Patel",
+          "id": "b64f783d-7ef1-524b-8b9c-401a2de0bd08",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "aad1b6ee-1e09-5f2e-adba-0a96d14d9a88",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T03:25:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Good. Pull the resolution notes from CAS-260132 before the call — the spindle-vibration fix is our proof point that preventive maintenance pays for itself.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T03:36:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "ab230a2b-b73b-575b-b012-6877f6f30375",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T03:36:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Done. For context on the open board: 'Willow Brook Legal — Office sensor deployment' at $6,075.00 and 'Copper Kite Design — Secure print rollout' at $5,700.00 are both sitting in Develop, so Granite Peak would be our largest active pursuit.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T03:47:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Alex Kim",
+          "id": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "a55fb083-2d34-5a5a-b9ec-1c234fa36398",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T03:47:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "03962d0d-add0-55fb-aee0-8e0b62860724",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "For Friday: the open board also carries 'Marigold Field Services — Mobile workstation expansion' at $4,950.00, 'Cedar Hollow Printing — Managed print fleet refresh' at $4,200.00, 'Orchard Signal Works — Managed print fleet refresh' at $6,450.00, and 'Juniper Ridge Furnishings — Document capture modernization' at $4,575.00.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T03:58:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "54bb479a-2418-513b-9060-aba45b379ff6",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T03:58:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Friday pipeline review — open board"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "'Blue Heron Stationery — Preventive maintenance program' at $5,325.00 moved to Propose this week — I will have a close date by Friday.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T04:09:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Sam Patel",
+          "id": "b64f783d-7ef1-524b-8b9c-401a2de0bd08",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "8ac9ffc3-7c94-58ce-9009-6e1703a23cdc",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T04:09:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "54bb479a-2418-513b-9060-aba45b379ff6",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "'Foxglove Learning — Secure print rollout' closed won at $7,950.00 and 'Silver Elm Logistics — Document capture modernization' closed won at $6,825.00. Both invoices are in flight.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T04:20:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Alex Kim",
+          "id": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "b6b7cc9d-0536-5888-9f8e-d68ebef8c4e7",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T04:20:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "54bb479a-2418-513b-9060-aba45b379ff6",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Strong quarter shaping up. Bring win and loss notes to the review — the Granite Peak strategy discussion carries the agenda.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "5c14862e-301a-5c23-adc7-1527e866b51f",
+        "teamId": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+      },
+      "createdDateTime": "2026-07-17T04:31:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Taylor Brooks",
+          "id": "a9d33055-32e6-5320-b3ef-570165f956ec",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "2420c4c4-d75d-5b17-8f03-5a56a6a46fca",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T04:31:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "54bb479a-2418-513b-9060-aba45b379ff6",
+      "subject": null
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('d072a2b6-3d61-5e51-8353-31c90df1c591')/channels('c64ee5cb-8955-5e0b-a529-e08748704201')/messages",
+  "@odata.count": 12,
+  "value": [
+    {
+      "attachments": [],
+      "body": {
+        "content": "Escalating CAS-260138: refrigeration unit alarm on aisle four at Harbor Lights Grocery. The telemetry alert shows the case temperature trending above safe range for more than 40 minutes. The case is High priority and Active.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T18:30:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Casey Rivera",
+          "id": "13705832-1253-5bcd-afd8-c7a759a16d4d",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "78427e0d-bc88-53a9-b851-184f7b3952d7",
+      "importance": "urgent",
+      "lastModifiedDateTime": "2026-07-16T18:30:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Harbor Lights aisle-four refrigeration alarm (CAS-260138)"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Acknowledged. Perishable stock is at risk, so treat this as same-day. Jordan, please call the store manager. I am paging Field Ops in their Dispatch channel now.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T18:41:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Morgan Ellis",
+          "id": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "4f5fcd9a-36e9-5d8b-a012-88666593f135",
+      "importance": "urgent",
+      "lastModifiedDateTime": "2026-07-16T18:41:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "78427e0d-bc88-53a9-b851-184f7b3952d7",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Store manager reached. They confirm the aisle-four unit compressor is short-cycling and the alarm keeps re-triggering. Notes logged on CAS-260138.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T18:52:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jordan Lee",
+          "id": "be4368f9-2d8f-5a72-aad0-7e400a346005",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "2cceb263-e770-5e7e-913c-62aed2d5470c",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-16T18:52:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "78427e0d-bc88-53a9-b851-184f7b3952d7",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "The telemetry alert re-fired at the top of the hour. If Field Ops cannot arrive today we should advise the store to move stock to the backup cases.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T19:03:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Casey Rivera",
+          "id": "13705832-1253-5bcd-afd8-c7a759a16d4d",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "4a3f7d3f-0217-5d55-a49e-db9fe966657b",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-16T19:03:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "78427e0d-bc88-53a9-b851-184f7b3952d7",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Field Ops confirms a technician is being dispatched today. Keep CAS-260138 Active until the unit holds temperature for two hours after the repair.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T19:14:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Morgan Ellis",
+          "id": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "758f0b2c-8f09-5b3b-9624-58c865d1a599",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-16T19:14:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "78427e0d-bc88-53a9-b851-184f7b3952d7",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "First response logged and the customer emailed a written summary. SLA clock met on CAS-260138.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T19:25:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jordan Lee",
+          "id": "be4368f9-2d8f-5a72-aad0-7e400a346005",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "a2d12b52-4d8d-5d93-ac75-a61e0b710966",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T19:25:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "78427e0d-bc88-53a9-b851-184f7b3952d7",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Lakeview University reports login failures on their open-enrollment benefits portal. Their IT service desk raised INC0010001 for the outage; our side is tracked as CAS-260137. Enrollment deadline pressure applies, so treat this as High.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T19:36:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Morgan Ellis",
+          "id": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "bf6d1739-7373-52ad-8d6f-4f247acee552",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-16T19:36:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Lakeview benefits portal outage (INC0010001)"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Reproduced the login failure from the customer-supplied screenshots. The error points at the single sign-on handshake, not at our document capture integration. Findings added to CAS-260137.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T19:47:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Casey Rivera",
+          "id": "13705832-1253-5bcd-afd8-c7a759a16d4d",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "ff665e92-576c-531e-b3bd-d922bcd11e17",
+      "importance": "high",
+      "lastModifiedDateTime": "2026-07-16T19:47:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "bf6d1739-7373-52ad-8d6f-4f247acee552",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Lakeview HR asked for hourly updates until INC0010001 is resolved. I set a reminder cadence and shared the update template.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T19:58:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jordan Lee",
+          "id": "be4368f9-2d8f-5a72-aad0-7e400a346005",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "85cb1000-900b-51a1-b94a-df36ea6862f4",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T19:58:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "bf6d1739-7373-52ad-8d6f-4f247acee552",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Lakeview IT confirms a mitigation is in place and INC0010001 is moving to resolved on their side. Monitor for one business day before closing CAS-260137.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T20:09:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Morgan Ellis",
+          "id": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "0a8a6b64-c076-5788-b328-7ebef24addd8",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T20:09:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "bf6d1739-7373-52ad-8d6f-4f247acee552",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "No new login failures reported in the last four hours. Drafting the resolution summary for the case record.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T20:20:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Casey Rivera",
+          "id": "13705832-1253-5bcd-afd8-c7a759a16d4d",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "fc18dc2f-161f-5f28-a23e-9bdf1815696c",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T20:20:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "bf6d1739-7373-52ad-8d6f-4f247acee552",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Lakeview confirmed the affected staff completed enrollment. Ready to close CAS-260137 on our side once the monitoring window ends.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "c64ee5cb-8955-5e0b-a529-e08748704201",
+        "teamId": "d072a2b6-3d61-5e51-8353-31c90df1c591"
+      },
+      "createdDateTime": "2026-07-16T20:31:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jordan Lee",
+          "id": "be4368f9-2d8f-5a72-aad0-7e400a346005",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "5c15e393-c05e-59f0-83d4-b9f91bf873f9",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-16T20:31:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "bf6d1739-7373-52ad-8d6f-4f247acee552",
+      "subject": null
+    }
+  ]
+}

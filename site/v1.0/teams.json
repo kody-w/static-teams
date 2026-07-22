@@ -1,0 +1,33 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams",
+  "@odata.count": 3,
+  "value": [
+    {
+      "createdDateTime": "2025-05-24T17:00:00.000Z",
+      "description": "Case triage, escalations, and customer communication for the service desk.",
+      "displayName": "Customer Service",
+      "id": "d072a2b6-3d61-5e51-8353-31c90df1c591",
+      "isArchived": false,
+      "visibility": "private",
+      "webUrl": "https://teams.asterlane.example/l/team/d072a2b6-3d61-5e51-8353-31c90df1c591"
+    },
+    {
+      "createdDateTime": "2025-06-23T17:00:00.000Z",
+      "description": "Pipeline coordination, deal rooms, and pursuit planning.",
+      "displayName": "Sales",
+      "id": "a0cf197b-fac6-5f3a-b029-ab9e9cee649e",
+      "isArchived": false,
+      "visibility": "private",
+      "webUrl": "https://teams.asterlane.example/l/team/a0cf197b-fac6-5f3a-b029-ab9e9cee649e"
+    },
+    {
+      "createdDateTime": "2025-07-23T17:00:00.000Z",
+      "description": "Technician dispatch, work order coordination, and field logistics.",
+      "displayName": "Field Ops",
+      "id": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9",
+      "isArchived": false,
+      "visibility": "private",
+      "webUrl": "https://teams.asterlane.example/l/team/fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+    }
+  ]
+}

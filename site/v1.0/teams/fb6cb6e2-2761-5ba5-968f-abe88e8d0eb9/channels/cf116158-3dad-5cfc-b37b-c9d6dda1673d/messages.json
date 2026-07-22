@@ -1,0 +1,114 @@
+{
+  "@odata.context": "https://teams.asterlane.example/v1.0/$metadata#teams('fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9')/channels('cf116158-3dad-5cfc-b37b-c9d6dda1673d')/messages",
+  "@odata.count": 4,
+  "value": [
+    {
+      "attachments": [],
+      "body": {
+        "content": "End-of-month van stock counts are due Friday. Log toner, relay kits, and sensor spares in the usual sheet so restock orders go out Monday.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "cf116158-3dad-5cfc-b37b-c9d6dda1673d",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T09:00:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Jamie Ortiz",
+          "id": "dfebd12b-a994-5824-96db-86aace483401",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "ba63efbc-fac6-5395-8433-210039ee9517",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T09:00:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": null,
+      "subject": "Van stock counts due"
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Mine is done. Flagging that I am down to one spare start relay after this week.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "cf116158-3dad-5cfc-b37b-c9d6dda1673d",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T09:11:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Riley Chen",
+          "id": "aa8c93ac-7561-5cba-a74b-5fcc40615c89",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "83cc4a0d-389a-5956-8d76-527807f8e403",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T09:11:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "ba63efbc-fac6-5395-8433-210039ee9517",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Same here — add start relays to the restock order, we have been burning through them on refrigeration calls.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "cf116158-3dad-5cfc-b37b-c9d6dda1673d",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T09:22:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Cameron Wells",
+          "id": "b9f908d9-d77d-5852-8504-0390c65005f6",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "26d278f7-c024-51e4-bbad-80516682096b",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T09:22:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "ba63efbc-fac6-5395-8433-210039ee9517",
+      "subject": null
+    },
+    {
+      "attachments": [],
+      "body": {
+        "content": "Counted and logged. I also returned the loaner vibration meter to the shop shelf.",
+        "contentType": "text"
+      },
+      "channelIdentity": {
+        "channelId": "cf116158-3dad-5cfc-b37b-c9d6dda1673d",
+        "teamId": "fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9"
+      },
+      "createdDateTime": "2026-07-17T09:33:00.000Z",
+      "from": {
+        "user": {
+          "displayName": "Drew Morgan",
+          "id": "f64c7f03-b5b0-55b9-81af-8c24e8001648",
+          "userIdentityType": "aadUser"
+        }
+      },
+      "id": "241e4818-8068-547e-9e5e-7018b5a9527e",
+      "importance": "normal",
+      "lastModifiedDateTime": "2026-07-17T09:33:00.000Z",
+      "mentions": [],
+      "messageType": "message",
+      "reactions": [],
+      "replyToId": "ba63efbc-fac6-5395-8433-210039ee9517",
+      "subject": null
+    }
+  ]
+}

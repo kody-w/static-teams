@@ -1,0 +1,126 @@
+{
+  "epoch": "2026-07-18T17:00:00.000Z",
+  "namespace": "845b4ce3-eb60-4f8d-b2a1-7cbb7e9c03dc",
+  "tenant": {
+    "name": "Aster Lane Office Systems",
+    "domain": "teams.asterlane.example"
+  },
+  "identities": [
+    {"name": "Jordan Lee", "role": "Customer Service Representative", "userId": "be4368f9-2d8f-5a72-aad0-7e400a346005"},
+    {"name": "Morgan Ellis", "role": "Customer Service Manager", "userId": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0"},
+    {"name": "Casey Rivera", "role": "Support Specialist", "userId": "13705832-1253-5bcd-afd8-c7a759a16d4d"},
+    {"name": "Taylor Brooks", "role": "Sales Manager", "userId": "a9d33055-32e6-5320-b3ef-570165f956ec"},
+    {"name": "Alex Kim", "role": "Account Executive", "userId": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39"},
+    {"name": "Sam Patel", "role": "Sales Representative", "userId": "b64f783d-7ef1-524b-8b9c-401a2de0bd08"},
+    {"name": "Riley Chen", "role": "Field Service Technician", "userId": "aa8c93ac-7561-5cba-a74b-5fcc40615c89"},
+    {"name": "Cameron Wells", "role": "Field Service Technician", "userId": "b9f908d9-d77d-5852-8504-0390c65005f6"},
+    {"name": "Jamie Ortiz", "role": "Field Service Technician", "userId": "dfebd12b-a994-5824-96db-86aace483401"},
+    {"name": "Drew Morgan", "role": "Field Service Technician", "userId": "f64c7f03-b5b0-55b9-81af-8c24e8001648"}
+  ],
+  "teams": [
+    {
+      "name": "Customer Service",
+      "description": "Case triage, escalations, and customer communication for the service desk.",
+      "channels": [
+        {
+          "name": "General",
+          "description": "Announcements and day-to-day coordination for the service desk.",
+          "messages": [
+            [1, null, "normal", "Queue coverage this week", "Coverage plan: Jordan owns the phone queue mornings, Casey owns web and email intake afternoons. I will float on escalations. Swap requests go in this thread."],
+            [0, 0, "normal", null, "Works for me. I will also keep an eye on the escalations channel while I am on the phones."],
+            [2, 0, "normal", null, "Confirmed. Web intake volume has been light this week, so I can absorb overflow from the phone queue after 2 PM."],
+            [1, null, "high", "Reminder: first response on every High priority case", "Reminder before the weekly review: every High priority case needs a logged first response inside the SLA window. If you cannot reach the customer, log the attempt on the case."],
+            [2, 3, "normal", null, "Understood. All of my open High cases have first responses logged as of this morning."]
+          ]
+        },
+        {
+          "name": "Escalations",
+          "description": "Active high-severity cases that need cross-team attention.",
+          "messages": [
+            [2, null, "urgent", "Harbor Lights aisle-four refrigeration alarm (CAS-260138)", "Escalating CAS-260138: refrigeration unit alarm on aisle four at Harbor Lights Grocery. The telemetry alert shows the case temperature trending above safe range for more than 40 minutes. The case is High priority and Active."],
+            [1, 0, "urgent", null, "Acknowledged. Perishable stock is at risk, so treat this as same-day. Jordan, please call the store manager. I am paging Field Ops in their Dispatch channel now."],
+            [0, 0, "high", null, "Store manager reached. They confirm the aisle-four unit compressor is short-cycling and the alarm keeps re-triggering. Notes logged on CAS-260138."],
+            [2, 0, "high", null, "The telemetry alert re-fired at the top of the hour. If Field Ops cannot arrive today we should advise the store to move stock to the backup cases."],
+            [1, 0, "high", null, "Field Ops confirms a technician is being dispatched today. Keep CAS-260138 Active until the unit holds temperature for two hours after the repair."],
+            [0, 0, "normal", null, "First response logged and the customer emailed a written summary. SLA clock met on CAS-260138."],
+            [1, null, "high", "Lakeview benefits portal outage (INC0010001)", "Lakeview University reports login failures on their open-enrollment benefits portal. Their IT service desk raised INC0010001 for the outage; our side is tracked as CAS-260137. Enrollment deadline pressure applies, so treat this as High."],
+            [2, 6, "high", null, "Reproduced the login failure from the customer-supplied screenshots. The error points at the single sign-on handshake, not at our document capture integration. Findings added to CAS-260137."],
+            [0, 6, "normal", null, "Lakeview HR asked for hourly updates until INC0010001 is resolved. I set a reminder cadence and shared the update template."],
+            [1, 6, "normal", null, "Lakeview IT confirms a mitigation is in place and INC0010001 is moving to resolved on their side. Monitor for one business day before closing CAS-260137."],
+            [2, 6, "normal", null, "No new login failures reported in the last four hours. Drafting the resolution summary for the case record."],
+            [0, 6, "normal", null, "Lakeview confirmed the affected staff completed enrollment. Ready to close CAS-260137 on our side once the monitoring window ends."]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sales",
+      "description": "Pipeline coordination, deal rooms, and pursuit planning.",
+      "channels": [
+        {
+          "name": "General",
+          "description": "Sales team announcements and pipeline hygiene.",
+          "messages": [
+            [3, null, "normal", "Pipeline hygiene before Friday", "Before Friday's review, please make sure every open opportunity has a current close date and a next step recorded. Stale next steps are the first thing the review flags."],
+            [4, 0, "normal", null, "Done on my side. Both of my open pursuits have next steps dated this week."],
+            [5, 0, "normal", null, "Updating mine this afternoon after the discovery call."],
+            [3, null, "normal", "New deal room", "I opened a dedicated deal room channel for the Granite Peak Manufacturing pursuit. All strategy for that account moves there so this channel stays readable."]
+          ]
+        },
+        {
+          "name": "Deal Room — Granite Peak",
+          "description": "Pursuit workspace for the Granite Peak Manufacturing account.",
+          "messages": [
+            [3, null, "high", "Granite Peak Manufacturing — pursuit kickoff", "Kicking off the deal room for Granite Peak Manufacturing. Post-mortem context first: we lost 'Granite Finch Labs — Office sensor deployment' at $8,325.00, and the loss notes point at late-stage discounting. We are not repeating that pattern here."],
+            [4, 0, "normal", null, "Their service history is our strongest asset. CAS-260132, the line three unplanned downtime from spindle vibration, was resolved by our field team and the customer credited the fast turnaround. I want that resolution story in the first meeting."],
+            [5, 0, "normal", null, "Comparable wins to anchor pricing: 'Maple Thread Textiles — Preventive maintenance program' closed won at $7,575.00 and 'Harbor Pine Consulting — Mobile workstation expansion' closed won at $7,200.00. Granite Peak floor operations also asked about mobile carts during the last field visit."],
+            [3, 0, "normal", null, "Target a proposal in the $8,000 to $9,500 range. Note that 'Prairie Wind Energy Cooperative — Mobile workstation expansion' at $9,450.00 stalled in Propose and was lost — keep the initial scope tighter than that one."],
+            [4, 0, "normal", null, "Agreed. I will create the opportunity record in CRM after the discovery call so the estimate reflects what operations actually asks for, not our guess."],
+            [5, 0, "normal", null, "Discovery call is booked with their operations lead for Thursday morning."],
+            [3, 0, "normal", null, "Good. Pull the resolution notes from CAS-260132 before the call — the spindle-vibration fix is our proof point that preventive maintenance pays for itself."],
+            [4, 0, "normal", null, "Done. For context on the open board: 'Willow Brook Legal — Office sensor deployment' at $6,075.00 and 'Copper Kite Design — Secure print rollout' at $5,700.00 are both sitting in Develop, so Granite Peak would be our largest active pursuit."],
+            [3, null, "normal", "Friday pipeline review — open board", "For Friday: the open board also carries 'Marigold Field Services — Mobile workstation expansion' at $4,950.00, 'Cedar Hollow Printing — Managed print fleet refresh' at $4,200.00, 'Orchard Signal Works — Managed print fleet refresh' at $6,450.00, and 'Juniper Ridge Furnishings — Document capture modernization' at $4,575.00."],
+            [5, 8, "normal", null, "'Blue Heron Stationery — Preventive maintenance program' at $5,325.00 moved to Propose this week — I will have a close date by Friday."],
+            [4, 8, "normal", null, "'Foxglove Learning — Secure print rollout' closed won at $7,950.00 and 'Silver Elm Logistics — Document capture modernization' closed won at $6,825.00. Both invoices are in flight."],
+            [3, 8, "normal", null, "Strong quarter shaping up. Bring win and loss notes to the review — the Granite Peak strategy discussion carries the agenda."]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Field Ops",
+      "description": "Technician dispatch, work order coordination, and field logistics.",
+      "channels": [
+        {
+          "name": "General",
+          "description": "Field team announcements and logistics.",
+          "messages": [
+            [8, null, "normal", "Van stock counts due", "End-of-month van stock counts are due Friday. Log toner, relay kits, and sensor spares in the usual sheet so restock orders go out Monday."],
+            [6, 0, "normal", null, "Mine is done. Flagging that I am down to one spare start relay after this week."],
+            [7, 0, "normal", null, "Same here — add start relays to the restock order, we have been burning through them on refrigeration calls."],
+            [9, 0, "normal", null, "Counted and logged. I also returned the loaner vibration meter to the shop shelf."]
+          ]
+        },
+        {
+          "name": "Dispatch",
+          "description": "Same-day scheduling and work order assignment.",
+          "messages": [
+            [8, null, "high", "Granite Peak spindle-vibration follow-up (CAS-260132)", "The post-resolution vibration check for CAS-260132 — line three unplanned downtime from spindle vibration at Granite Peak Manufacturing — is due this week. The resolution notes call for a follow-up reading under full load. Requesting a slot."],
+            [9, 0, "normal", null, "I am holding WO-260106 (Orchard Signal Works, control panel intermittently restarts) and WO-260113 (Juniper Ridge Furnishings, desk assembly guide) today. Thursday morning is my first opening."],
+            [6, 0, "normal", null, "I can take it Wednesday after WO-260102 (Marigold Field Services, mobile workstation cart wheel) wraps — that site is twenty minutes from Granite Peak."],
+            [8, 0, "normal", null, "Wednesday it is. Riley, bring the vibration meter and capture readings on line three under full production load."],
+            [7, 0, "normal", null, "Reminder: log the readings against the case so Customer Service can attach them to the CAS-260132 history."],
+            [6, 0, "normal", null, "Confirmed. WO-260111 (Granite Finch Labs, sensor kit calibration report) is adjacent territory, so I will swing by there if the Granite Peak visit finishes early."],
+            [8, 0, "normal", null, "Approved. Dispatch board updated for Wednesday."],
+            [7, null, "urgent", "Harbor Lights aisle-four refrigeration — same-day dispatch (CAS-260138)", "Escalations needs same-day service on the aisle-four refrigeration alarm at Harbor Lights Grocery, tracked as CAS-260138. The telemetry alert shows case temperature out of range and the compressor is reportedly short-cycling."],
+            [9, 7, "high", null, "I can be on site in about 90 minutes after clearing WO-260100 (Cedar Hollow Printing, replacement toner shipment)."],
+            [7, 7, "high", null, "Assigned to Drew. Short-cycling suggests the start relay or contactor — bring the relay kit and a spare contactor."],
+            [9, 7, "normal", null, "On site. Confirmed short-cycling at the compressor; replaced the start relay. The unit is pulling back down into range now."],
+            [7, 7, "normal", null, "Hold on site until it keeps temperature for two hours per the Escalations request, then report back on CAS-260138."],
+            [9, 7, "normal", null, "Two-hour hold complete and temperature is stable. The telemetry alert has cleared. Notes sent to Customer Service for the case record."]
+          ]
+        }
+      ]
+    }
+  ]
+}

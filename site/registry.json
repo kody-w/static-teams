@@ -1,0 +1,98 @@
+{
+  "collections": [
+    {
+      "bytes": 1303,
+      "channel": null,
+      "count": 3,
+      "path": "v1.0/teams.json",
+      "sha256": "7a5dbe317582b6796d088a8f377b970e6a7c09f1cd9195b1b1cab8d7cd218b1d",
+      "team": null
+    },
+    {
+      "bytes": 908,
+      "channel": null,
+      "count": 2,
+      "path": "v1.0/teams/a0cf197b-fac6-5f3a-b029-ab9e9cee649e/channels.json",
+      "sha256": "86b0a277ae41d20cbf1c549e6062b9e6cda5a61b0c6ed1a924bbbc151cad1ee8",
+      "team": "Sales"
+    },
+    {
+      "bytes": 12347,
+      "channel": "Deal Room — Granite Peak",
+      "count": 12,
+      "path": "v1.0/teams/a0cf197b-fac6-5f3a-b029-ab9e9cee649e/channels/5c14862e-301a-5c23-adc7-1527e866b51f/messages.json",
+      "sha256": "3501e350d2567000f27648308bf6817a589a9141c3a1626c9cdcfc16b1035894",
+      "team": "Sales"
+    },
+    {
+      "bytes": 3878,
+      "channel": "General",
+      "count": 4,
+      "path": "v1.0/teams/a0cf197b-fac6-5f3a-b029-ab9e9cee649e/channels/e734b25d-3424-5b82-bc08-2d33be0d3606/messages.json",
+      "sha256": "0b03b78d414bb7258e0e9898111e7d942965a57ec543a985149a5a8fd1429ce6",
+      "team": "Sales"
+    },
+    {
+      "bytes": 907,
+      "channel": null,
+      "count": 2,
+      "path": "v1.0/teams/d072a2b6-3d61-5e51-8353-31c90df1c591/channels.json",
+      "sha256": "da48ae18276f87248f861c50e33819649d0d059d7e65d31ad350218e0a35ab93",
+      "team": "Customer Service"
+    },
+    {
+      "bytes": 4890,
+      "channel": "General",
+      "count": 5,
+      "path": "v1.0/teams/d072a2b6-3d61-5e51-8353-31c90df1c591/channels/8c82dca0-71a3-574d-b9c4-49b4685475b2/messages.json",
+      "sha256": "3c36f976ee3b2a78060b503dd1ca02b1c803568686d067155399ccd1c36642c3",
+      "team": "Customer Service"
+    },
+    {
+      "bytes": 11815,
+      "channel": "Escalations",
+      "count": 12,
+      "path": "v1.0/teams/d072a2b6-3d61-5e51-8353-31c90df1c591/channels/c64ee5cb-8955-5e0b-a529-e08748704201/messages.json",
+      "sha256": "873d7b94e5c826c34ef24f4a468468a781bc7ff92a60f0d1e777844f4b80eb2f",
+      "team": "Customer Service"
+    },
+    {
+      "bytes": 868,
+      "channel": null,
+      "count": 2,
+      "path": "v1.0/teams/fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9/channels.json",
+      "sha256": "b6f6b258df4c3f347ad4175dfb4b01ee01dbd05ff192efe2cf77c1d3d96c8e5b",
+      "team": "Field Ops"
+    },
+    {
+      "bytes": 3848,
+      "channel": "General",
+      "count": 4,
+      "path": "v1.0/teams/fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9/channels/cf116158-3dad-5cfc-b37b-c9d6dda1673d/messages.json",
+      "sha256": "41988099c11de8595e0879aead9b33923eb650329ec51ca0085bf3e10b539a79",
+      "team": "Field Ops"
+    },
+    {
+      "bytes": 12643,
+      "channel": "Dispatch",
+      "count": 13,
+      "path": "v1.0/teams/fb6cb6e2-2761-5ba5-968f-abe88e8d0eb9/channels/fc539ff7-8611-5647-afe8-45b769a27316/messages.json",
+      "sha256": "75c75ec5fdeae4ab54f8a330ea0cced852c5c093410ec3b2a128400b8ebc0348",
+      "team": "Field Ops"
+    }
+  ],
+  "counts": {
+    "channels": 6,
+    "messages": 50,
+    "teams": 3
+  },
+  "epoch": "2026-07-18T17:00:00.000Z",
+  "generatedFrom": [
+    "data/source.json"
+  ],
+  "schemaVersion": 1,
+  "tenant": {
+    "domain": "teams.asterlane.example",
+    "name": "Aster Lane Office Systems"
+  }
+}
